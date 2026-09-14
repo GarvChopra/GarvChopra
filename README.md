@@ -119,6 +119,20 @@ A food delivery platform for browsing restaurants, managing carts, and placing o
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
+### Engineering Activity
+
+<div align="center">
+
+<a href="https://github.com/GarvChopra">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GarvChopra&show_icons=true&hide=issues&theme=default&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
+</a>
+
+<a href="https://github.com/GarvChopra">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GarvChopra&layout=compact&theme=default&hide_border=true&langs_count=8" />
+</a>
+
+</div>
+
 ### Cloud & Tooling
 
 <p>
