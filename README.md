@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garv.png">
-  <img width="100%" src="assets/garv.gif" alt="Garv Chopra, software developer and product builder in Delhi. A metro crosses the skyline at sunset.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/delhimetro.png">
+  <img width="100%" src="assets/delhimetro.gif" alt="Garv Chopra, software developer and product builder in Delhi. A metro crosses the skyline at sunset.">
 </picture>
 
 <p align="center">
@@ -9,9 +9,13 @@
   <a href="mailto:garvchopra0810@gmail.com"><strong>Email ↗</strong></a>
 </p>
 
-I've built a video editor for musicians, a care platform for families and a dungeon crawler in Java. I like taking a rough idea all the way to a product someone can use.
+I'm **Garv Chopra**, a software developer from Delhi, India. I founded **NextTrim**, co-founded **SmartPoli** and build with **Team Nexons**.
 
-**150+ hackathons** · National-level hackathon winner · Building with **Team Nexons**
+I started with web development and gradually took on more of the work behind the interface. Today I move between designing an interaction, building the API behind it and getting the product into people's hands. I especially enjoy creative coding, where a few lines of code can change how a song feels on screen.
+
+**150+ hackathons · National-level hackathon winner**
+
+Hackathons are where I practice deciding what to build first. I like working with a small team to turn a rough idea into something we can demo, then figuring out what it would take to keep it running after the event.
 
 <a href="https://nexttrim.in"><img width="100%" src="assets/nexttrim.png" alt="Visit NextTrim, the music video studio I founded"></a>
 
@@ -30,20 +34,34 @@ I work on the backend and the tools patients and caregivers use to follow treatm
 
 </details>
 
+## How I work
+
+**Web and backend** · I use React and Vite for interfaces, Node.js and Express for APIs, and PostgreSQL for relational data. I also work with Python and Flask, and use Java for projects where I want more control over the game loop and rendering.
+
+**Creative engineering** · I work with audio visualization, animated typography and video processing. One problem I enjoy is keeping the timing of a lyric consistent as an artist changes a cut, previews it and exports the final video.
+
+**Applied AI** · I'm exploring how to connect language models to retrieval systems and how agents can carry out multi-step tasks. I also work with vision models and image classification.
+
 <details>
-<summary><strong>Inside my toolkit　/　Code, AI and creative technology</strong></summary>
+<summary><strong>Full toolkit　/　Languages, frameworks and infrastructure</strong></summary>
 
 - **Languages** · Java, Python, JavaScript, C, SQL
 - **Web** · React, Vite, Node.js, Express, Flask
 - **Data** · PostgreSQL, Neon, Firebase, MySQL
-- **Applied AI** · LLM integration, agents, computer vision, classification and retrieval
+- **AI** · LLM integration, agents, prompt engineering, computer vision, classification and retrieval
 - **Creative coding** · Motion graphics, audio visualization and video processing
 - **Infrastructure** · Git, GitHub, Linux, Render, Razorpay
 
 </details>
 
----
+## Questions I'm exploring
 
-**Open to software engineering and applied AI internships.** I'd also love to work with early-stage founders.
+- How can an AI editing assistant suggest a useful scene change while keeping the artist in control?
+- How can a network keep a connection alive when a train passes through a stretch of weak coverage?
+- How can an independent developer keep a video rendering service responsive as more people start exporting at once?
 
-[garvchopra0810@gmail.com ↗](mailto:garvchopra0810@gmail.com)
+## Let's work together
+
+I'm open to **software engineering and applied AI internships** and collaborations with early-stage founders. I'd love to work directly with a small team on creative tools, backend systems or AI features that people use in their daily work.
+
+[Email me ↗](mailto:garvchopra0810@gmail.com)　 · 　[Visit my portfolio ↗](https://garvchopra.github.io)　 · 　[Browse my repositories ↗](https://github.com/GarvChopra?tab=repositories)
