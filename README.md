@@ -2,175 +2,183 @@
 
 # Garv Chopra
 
-**Builder · Delhi, India**
+**Software Developer · Product Builder · Delhi, India**
 
-<a href="https://garvchopra.github.io">
-<img src="https://img.shields.io/badge/Portfolio-garvchopra.github.io-0a0a0a?style=flat-square&labelColor=0a0a0a" alt="Portfolio" />
-</a>
-<a href="mailto:garvchopra0810@gmail.com">
-<img src="https://img.shields.io/badge/Email-garvchopra0810%40gmail.com-EA4335?style=flat-square&labelColor=0a0a0a" alt="Email" />
-</a>
-<a href="https://github.com/GarvChopra">
-<img src="https://img.shields.io/badge/GitHub-GarvChopra-181717?style=flat-square&labelColor=0a0a0a" alt="GitHub" />
-</a>
+Building at the intersection of software engineering, applied AI and creative technology.
+
+[Portfolio](https://garvchopra.github.io) · [Email](mailto:garvchopra0810@gmail.com) · [GitHub](https://github.com/GarvChopra)
 
 </div>
 
-<br>
+---
 
-I write production software end-to-end — from data model to deployed UI. I work primarily in **Java**, **Python**, and **React**, and I'm currently focused on the intersection of applied AI and civic systems. I care about systems that ship, not slides that explain why they didn't.
+## About Me
+
+I started with web development and gradually moved towards building complete products, exploring applied AI, backend engineering and creative technology along the way.
+
+I'm the founder of **NextTrim**, co-founder of **SmartPoli**, and I build with **Team Nexons**.
+
+I've participated in 150+ hackathons, including a national-level hackathon win. I enjoy taking ideas from early prototypes to functional, deployed products and working on problems that have real-world relevance.
+
+- Exploring applied AI, creative technology and distributed systems.
+- Building and shipping independent software products.
+- Interested in working directly with early-stage startup teams.
 
 ---
 
-### Focus Areas
+## Selected Projects
 
-- **Backend systems** — Flask APIs, REST design, authentication, file handling, third-party integrations
-- **Frontend engineering** — React, interactive UIs, real-time dashboards, geospatial interfaces
-- **Applied AI** — vision models for classification, LLM prompt engineering, retrieval, agentic workflows
-- **Geospatial software** — interactive maps, GPS pipelines, location intelligence
-- **Data structures & algorithms** — daily practice, problem-solving rigor
+### NextTrim — Founder
+
+[Visit Website](https://nexttrim.in) · Creative Technology
+
+A web-based creative studio that transforms music into visual art, cinematic promotional videos and animated lyric videos.
+
+- Custom motion graphics and music visualization.
+- Animated lyrics and typography.
+- Timeline-based video editing.
+- Creative marketplace for templates, music and visuals.
+- Video rendering and export infrastructure.
+- Integrated authentication and payment system.
+
+**Focus:** Creative engineering, product development, motion graphics and video processing.
+
+### SmartPoli — Co-Founder
+
+[Visit Website](https://smartpoli.in) · Healthcare Technology
+
+A healthcare adherence platform designed to help patients, families and healthcare professionals maintain continuity of care beyond clinical appointments.
+
+- Healthcare adherence workflows.
+- Patient and caregiver collaboration.
+- Treatment and therapy continuity.
+- Healthcare product research and development.
+
+**Focus:** Digital health, backend systems and product development.
+
+### Project Dead Zone
+
+Networking · Research & Development
+
+An experimental approach to improving internet connectivity in trains and metros experiencing cellular dead zones.
+
+- Multi-hop network communication.
+- Bandwidth aggregation.
+- Wi-Fi HaLow feasibility research.
+- Virtual network simulation and connectivity testing.
+
+**Status:** Research and experimental prototype.
+
+### Shadow Dungeon
+
+Game Development
+
+An original Java-based 2D dungeon crawler built without an existing game engine.
+
+- Custom game loop and rendering pipeline.
+- Procedural room generation.
+- Combat and progression mechanics.
+
+**Stack:** Java, Swing, OOP
+
+### Food Delivery Platform
+
+Full-Stack Development
+
+A full-stack application with restaurant browsing, cart management, authentication and order processing.
+
+**Stack:** React, Vite, Node.js, Express, PostgreSQL
 
 ---
 
-### Selected Work
+## Achievements
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### Shadow Dungeon
-
-*2D action game engine · In development*
-
-Java-based dungeon crawler built ground-up without an existing engine. Custom game loop, entity-component-style architecture, procedural room generation, and combat mechanics designed around gameplay feel.
-
-- Pure Java + Swing rendering pipeline
-- Original combat and progression systems
-- Focus on system design over feature count
-
-**Stack:** Java · Swing · OOP design patterns
-
-</td>
-
-<td width="50%" valign="top">
-
-#### Food Delivery App
-
-*Full-stack web app · In development*
-
-A food delivery platform built with React and Node.js, allowing users to browse restaurants, manage carts, and place orders.
-
-- React + Vite frontend with dynamic menu browsing
-- Node.js + Express REST API backend
-- User authentication and order management
-- Cart system with real-time updates
-
-**Stack:** React · Vite · Node.js · Express · PostgreSQL · Neon
-
-</td>
-</tr>
-</table>
+- Participated in 150+ hackathons.
+- National-level hackathon winner.
+- Founder of NextTrim.
+- Co-founder of SmartPoli.
+- Building independent projects with Team Nexons.
 
 ---
 
-### Technical Skills
+## Technical Skills
 
-**Languages & Frameworks**
+**Languages**
 
-<p>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Backend & Frameworks**
+**Frontend & Backend**
 
-<p>
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/REST_APIs-25A162?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white" />
-<img src="https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white" />
-</p>
-
-**AI / ML Integration**
-
-<p>
-<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Llama_4_Scout-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
-<img src="https://img.shields.io/badge/Vision_Models-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=for-the-badge" />
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Databases**
 
-<p>
-<img src="https://img.shields.io/badge/Neon_DB-00E599?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=00342C" />
-<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Cloud & Tooling**
+**AI & Creative Engineering**
 
-<p>
-<img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+- LLM integration and agentic workflows
+- Vision models and classification
+- Prompt engineering and retrieval systems
+- Programmatic motion graphics
+- Audio visualization and video processing
 
-**External APIs**
+**Infrastructure & Tooling**
 
-<p>
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" />
-<img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" />
-<img src="https://img.shields.io/badge/MapTiler-0E3F61?style=for-the-badge&logo=maptiler&logoColor=white" />
-<img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=flat-square&logo=razorpay&logoColor=white)
 
 ---
 
-### Engineering Activity
+## Currently Exploring
+
+- Applied AI and agentic software systems.
+- Creative coding and generative visual experiences.
+- Distributed networking and connectivity.
+- Scalable backend architectures.
+- Building sustainable software products.
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/GarvChopra">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=GarvChopra&theme=default&hide_border=true" alt="GitHub Streak" />
-</a>
+<img src="https://streak-stats.demolab.com?user=GarvChopra&theme=transparent&hide_border=true" alt="GitHub Streak" />
 
-<br><br>
-
-<a href="https://github.com/GarvChopra?tab=repositories">
-<img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://github.com/GarvChopra?tab=stars">
-<img src="https://img.shields.io/badge/View_Starred_Projects-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+[View All Repositories](https://github.com/GarvChopra?tab=repositories)
 
 </div>
 
 ---
 
-### Engineering Principles
+## Let's Connect
 
-> **Build small. Ship fast. Iterate ruthlessly.**  
-> Production reality beats whiteboard theory. The codebase that boots and serves a real user is worth more than the perfect design that never leaves the doc.
+I'm open to software engineering and applied AI internships, early-stage startup collaborations, and opportunities to work directly with founding teams.
 
-> **Read the error message. Then read it again.**  
-> Most "impossible" bugs are precisely what the stack trace already said.
-
-> **Working before pretty. Pretty before clever.**  
-> Clever code without working code is just decoration on a broken thing.
+- **Portfolio:** https://garvchopra.github.io
+- **Email:** garvchopra0810@gmail.com
+- **NextTrim:** https://nexttrim.in
+- **SmartPoli:** https://smartpoli.in
 
 ---
 
 <div align="center">
 
-<sub>Open to internship and full-time opportunities in software engineering, applied AI, and backend systems.</sub>
+**Always building. Always experimenting.**
 
 </div>
