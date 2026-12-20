@@ -9,7 +9,7 @@
   <a href="mailto:garvchopra0810@gmail.com"><strong>Email ↗</strong></a>
 </p>
 
-I'm **Garv Chopra**, a software developer from Delhi, India. I founded **NextTrim**, co-founded **SmartPoli** and build with **Team Nexons**.
+I'm **Garv Chopra**, a software developer from Delhi, India. I founded **NextTrim**, co-founded **SmartPoli** .
 
 I started with web development and gradually took on more of the work behind the interface. Today I move between designing an interaction, building the API behind it and getting the product into people's hands. I especially enjoy creative coding, where a few lines of code can change how a song feels on screen.
 
