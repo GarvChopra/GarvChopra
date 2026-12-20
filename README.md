@@ -1,77 +1,49 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/garv.png">
-  <img width="100%" src="assets/garv.gif" alt="Garv Chopra — Software developer and product builder in Delhi, India">
+  <img width="100%" src="assets/garv.gif" alt="Garv Chopra, software developer and product builder in Delhi. A metro crosses the skyline at sunset.">
 </picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://garvchopra.github.io"><strong>Portfolio ↗</strong></a>　 · 　
+  <a href="https://github.com/GarvChopra?tab=repositories"><strong>Code ↗</strong></a>　 · 　
+  <a href="mailto:garvchopra0810@gmail.com"><strong>Email ↗</strong></a>
+</p>
 
-[Portfolio ↗](https://garvchopra.github.io)　 / 　[Email ↗](mailto:garvchopra0810@gmail.com)　 / 　[GitHub ↗](https://github.com/GarvChopra)
+I've built a video editor for musicians, a care platform for families and a dungeon crawler in Java. I like taking a rough idea all the way to a product someone can use.
 
-</div>
+**150+ hackathons** · National-level hackathon winner · Building with **Team Nexons**
 
-## 01　About me
+<a href="https://nexttrim.in"><img width="100%" src="assets/nexttrim.png" alt="Visit NextTrim, the music video studio I founded"></a>
 
-I build tools for musicians, software for healthcare teams and experiments in networking. I started with web development. These days I work across backend engineering, applied AI and creative coding.
+Artists can time lyrics to a track, edit a timeline and export a finished video. I built the motion graphics, template marketplace and rendering pipeline.
 
-I founded **NextTrim**, co-founded **SmartPoli** and build with **Team Nexons**. I've taken part in **150+ hackathons** and won a national-level hackathon.
+<a href="https://smartpoli.in"><img width="100%" src="assets/smartpoli.png" alt="Visit SmartPoli, the healthcare platform I co-founded"></a>
 
-## 02　Selected work
+I work on the backend and the tools patients and caregivers use to follow treatment and therapy routines between visits.
 
-### [NextTrim ↗](https://nexttrim.in)
+<details>
+<summary><strong>More projects　/　Networks, games and web apps</strong></summary>
 
-**Founder · Creative technology**
+- **Project Dead Zone** — Can trains stay connected through gaps in cellular coverage? I'm testing multi-hop networking, bandwidth aggregation and Wi-Fi HaLow in simulations.
+- **Shadow Dungeon** — A Java and Swing dungeon crawler with a custom game loop, procedural rooms and combat.
+- **Food Delivery Platform** — Restaurant discovery, carts, authentication and ordering with React, Express and PostgreSQL.
 
-How do you turn a song into a finished lyric video? I built a browser studio where artists can time lyrics, edit a timeline, choose motion graphics and export a video. My work spans audio visualization, animated typography, the creative marketplace, rendering, authentication and payments.
+</details>
 
-### [SmartPoli ↗](https://smartpoli.in)
+<details>
+<summary><strong>Inside my toolkit　/　Code, AI and creative technology</strong></summary>
 
-**Co-founder · Digital health**
+- **Languages** · Java, Python, JavaScript, C, SQL
+- **Web** · React, Vite, Node.js, Express, Flask
+- **Data** · PostgreSQL, Neon, Firebase, MySQL
+- **Applied AI** · LLM integration, agents, computer vision, classification and retrieval
+- **Creative coding** · Motion graphics, audio visualization and video processing
+- **Infrastructure** · Git, GitHub, Linux, Render, Razorpay
 
-Care continues between appointments. SmartPoli helps patients, families and healthcare professionals coordinate treatment and therapy routines. I work on adherence workflows, backend systems and product research.
-
-### Project Dead Zone
-
-**Networking · Research prototype**
-
-I'm exploring how trains and metros could stay connected through cellular dead zones. The prototype investigates multi-hop communication, bandwidth aggregation and Wi-Fi HaLow through virtual network simulations and connectivity tests.
-
-### Shadow Dungeon
-
-**Java · Swing · Object-oriented programming**
-
-A 2D dungeon crawler built from scratch. I wrote the game loop and rendering pipeline, generated rooms procedurally and designed the combat and progression systems.
-
-### Food Delivery Platform
-
-**React · Vite · Node.js · Express · PostgreSQL**
-
-A full-stack ordering flow covering authentication, restaurant browsing, cart management and order processing.
-
-## 03　Toolkit
-
-| Area | Tools and techniques |
-| :--- | :--- |
-| Languages | Java, Python, JavaScript, C, SQL |
-| Web | React, Node.js, Express, Flask, Vite |
-| Data | PostgreSQL, Neon, Firebase, MySQL |
-| Applied AI | LLM integration, agents, vision models, classification, prompting and retrieval |
-| Creative engineering | Programmatic motion graphics, audio visualization, video processing |
-| Infrastructure | Git, GitHub, Linux, Render, Razorpay |
-
-## 04　Currently exploring
-
-- Agentic software and scalable backends for independent products
-- Generative motion and creative coding
-- Distributed networks and connectivity on the move
-
-[Explore all repositories ↗](https://github.com/GarvChopra?tab=repositories)
-
-## 05　Let's connect
-
-I'm open to software engineering and applied AI internships, collaborations with early-stage startups and opportunities to work directly with founding teams.
-
-**[garvchopra0810@gmail.com](mailto:garvchopra0810@gmail.com)**  ·  [Portfolio](https://garvchopra.github.io)  ·  [NextTrim](https://nexttrim.in)  ·  [SmartPoli](https://smartpoli.in)
+</details>
 
 ---
 
-**Always building. Always experimenting.**
+**Open to software engineering and applied AI internships.** I'd also love to work with early-stage founders.
+
+[garvchopra0810@gmail.com ↗](mailto:garvchopra0810@gmail.com)
